@@ -1,0 +1,7 @@
+node_modules/
+preview-premium/
+preview-premium-v2/
+preview-premium-v3/
+preview-equal-boxes/
+*.log
+.env

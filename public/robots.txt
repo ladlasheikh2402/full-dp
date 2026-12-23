@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://full-dp-by-sheikhali.vercel.app/sitemap.xml
